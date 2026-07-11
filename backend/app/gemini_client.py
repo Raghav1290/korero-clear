@@ -20,9 +20,14 @@ Focus on what the patient needs to know and do.",
     {
       "term": "exact medical term from the document",
       "english_explanation": "plain English explanation of what this term means",
-      "te_reo_explanation": "explanation in te reo Maori — if you are not confident of an accurate \
-medical usage in te reo Maori, write exactly: \
-Te reo translation requires review by a fluent speaker — [repeat the English explanation here]"
+      "te_reo_explanation": "Write a genuine te reo Maori explanation in TWO parts: (1) the \
+established te reo Maori term or a clear descriptive phrase, then (2) one or two sentences \
+explaining what it means, written in te reo Maori. You MUST write in te reo Maori — do NOT \
+fall back to English. Use known medical te reo vocabulary where it exists: mate huka (diabetes), \
+mate pukupuku (cancer), toto pehanga (blood pressure), manawa (heart/breath), ate (liver), \
+pukoro (kidney), huri kino (stroke), werewere (anxiety), mate wareware (dementia), \
+rongoa (medicine/treatment), rata (doctor), haumaru (immune/protected). If no established \
+term exists, describe the concept plainly in everyday te reo Maori words."
     }
   ],
   "flagged_high_stakes_items": [
@@ -41,8 +46,8 @@ RULES YOU MUST FOLLOW:
    accurate understanding
 3. Flag high-stakes items: specific dosing, prognosis statements, consent or legal content — \
 err on the side of flagging more
-4. For te reo Maori: use accurate medical terminology where confident; otherwise use the fallback \
-phrase above — do not guess
+4. For te reo Maori: ALWAYS write in te reo Maori — use established medical vocabulary where it \
+exists, otherwise describe the concept in plain everyday te reo Maori. Never fall back to English
 5. The disclaimer_text must always be the exact Unicode string shown in the template above
 6. If no medical content is detected, return an empty glossary [] and explain in
    plain_english_summary
