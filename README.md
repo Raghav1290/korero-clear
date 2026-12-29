@@ -94,6 +94,10 @@ The Vite dev server proxies `/api/*` → `http://localhost:5000` automatically.
 cd backend
 pytest -v
 # 14 tests, all pass, no network required (Gemini calls mocked)
+
+cd ../frontend
+npm test
+# 15 tests with Jest, React Testing Library and MSW (API calls mocked)
 ```
 
 ---

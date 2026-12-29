@@ -36,4 +36,8 @@ export default [
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
     },
   },
+  {
+    files: ['src/**/*.test.jsx', 'src/test/**'],
+    languageOptions: { globals: { ...globals.browser, ...globals.jest } },
+  },
 ]
